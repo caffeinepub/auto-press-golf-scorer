@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Deep navy dark theme */
+    --background: 0.12 0.025 240;
+    --foreground: 0.93 0.01 240;
+    --card: 0.15 0.028 240;
+    --card-foreground: 0.93 0.01 240;
+    --popover: 0.13 0.028 240;
+    --popover-foreground: 0.93 0.01 240;
+    --primary: 0.55 0.2 260;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.2 0.03 240;
+    --secondary-foreground: 0.93 0.01 240;
+    --muted: 0.2 0.025 240;
+    --muted-foreground: 0.7 0.03 240;
+    --accent: 0.2 0.03 240;
+    --accent-foreground: 0.93 0.01 240;
+    --destructive: 0.57 0.22 27;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.28 0.04 240;
+    --input: 0.28 0.04 240;
+    --ring: 0.55 0.2 260;
+    --chart-1: 0.55 0.2 260;
+    --chart-2: 0.57 0.22 27;
+    --chart-3: 0.47 0.02 240;
+    --chart-4: 0.7 0.15 140;
+    --chart-5: 0.7 0.18 60;
+    --sidebar: 0.13 0.028 240;
+    --sidebar-foreground: 0.93 0.01 240;
+    --sidebar-primary: 0.55 0.2 260;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.2 0.03 240;
+    --sidebar-accent-foreground: 0.93 0.01 240;
+    --sidebar-border: 0.28 0.04 240;
+    --sidebar-ring: 0.55 0.2 260;
+
+    /* Golf-specific tokens */
+    --team-a: 0.55 0.2 260;
+    --team-b: 0.57 0.22 27;
+    --draw-color: 0.47 0.02 240;
+    --inset-bg: 0.13 0.028 240;
+    --success: 0.65 0.18 145;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", -apple-system, sans-serif;
+  }
+}
